@@ -23,6 +23,20 @@
 
 </div>
 
+<!-- ===== INTRODUCTION ===== -->
+---
+<h2 align="center">👋 Hey There! Welcome to My GitHub Profile</h2>
+
+<p align="center">
+  <b>Building. Learning. Evolving.</b>
+</p>
+
+<p align="center">
+  I'm Ajay, a Computer Science student specializing in AI & ML,
+  passionate about Python, Backend Development and Artificial Intelligence.
+  I enjoy building practical projects and learning how things work behind the scenes.
+</p>
+
 ---
 
 ## 👋 About Me
