@@ -4,22 +4,42 @@
 
 <br>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&duration=2500&center=true&vCenter=true&width=850&color=667EEA&lines=AI+Engineer+in+Progress;Python+Developer;Building+Real+World+AI+Projects;Backend+Developer;Always+Learning" alt="Typing SVG" />
-</a>
-</a>
+<!-- PROFILE INTRO SECTION -->
 
-<br><br>
+<table border="0">
+<tr>
+<td width="35%" align="center">
+<img src="./assets/profile.png"
+     width="190"
+     style="border-radius: 50%;"
+     alt="Ajay Narware"/>
+</td>
+
+<td width="65%" align="center">
+
+<h2>Hey, I'm Ajay Narware 👋</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9B8CFF&center=true&vCenter=true&width=400&lines=Python+Developer;Backend+Developer;AI+%2F+ML+Enthusiast;Aspiring+AI+Engineer"
+     alt="Typing SVG"/>
+
+<br/>
 
 <a href="mailto:ajaynarware2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/ajay-narware-a62a42328">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=ajaynarware2006-collab&style=for-the-badge&label=PROFILE+VIEWS&color=764BA2"/>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ajaynarware2006-collab&label=PROFILE+VIEWS&color=8957e5&style=for-the-badge"
+     alt="Profile Views"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
