@@ -9,7 +9,7 @@
 <table border="0">
 <tr>
 <td width="35%" align="center">
-<img src="./assets/profile.png"
+<img src="profile.jpg"
      width="190"
      style="border-radius: 50%;"
      alt="Ajay Narware"/>
