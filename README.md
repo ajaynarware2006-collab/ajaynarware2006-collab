@@ -19,7 +19,7 @@
 
 <h2>Hey, I'm Ajay Narware 👋</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9B8CFF&center=true&vCenter=true&width=400&lines=Python+Developer;Backend+Developer;Backend+Developer;AI+%2F+ML Student;Aspiring+AI+Engineer"
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9B8CFF&center=true&vCenter=true&width=400&lines=Python+Developer;Backend+Developer;AI+%2F+ML+Student;Aspiring+AI+Engineer"
      alt="Typing SVG"/>
 
 <br/>
