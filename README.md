@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:667EEA,100:764BA2&text=Ajay%20Narware&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Software%20Engineer%20•%20AI%20Enthusiast%20•%20Data%20Explorer&descAlignY=60&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:667EEA,100:764BA2&text=Ajay%20Narware&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Software%20Engineer%20•%20Backend%20Developer%20•%20Data%20Explorer&descAlignY=60&descSize=18&animation=fadeIn" />
 
 <br>
 
@@ -10,7 +10,7 @@
 <tr>
 <td width="35%" align="center">
 <img src="profile.jpg"
-     width="190"
+     width="210"
      style="border-radius: 50%;"
      alt="Ajay Narware"/>
 </td>
@@ -19,7 +19,7 @@
 
 <h2>Hey, I'm Ajay Narware 👋</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9B8CFF&center=true&vCenter=true&width=400&lines=Python+Developer;Backend+Developer;AI+%2F+ML+Enthusiast;Aspiring+AI+Engineer"
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9B8CFF&center=true&vCenter=true&width=400&lines=Python+Developer;Backend+Developer;Backend+Developer;AI+%2F+ML Student;Aspiring+AI+Engineer"
      alt="Typing SVG"/>
 
 <br/>
